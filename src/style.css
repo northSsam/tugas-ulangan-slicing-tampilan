@@ -1,0 +1,463 @@
+/* ==========no 1========= */
+/* {
+    padding: 0px;
+    margin: 0px;
+}  */
+
+
+/* body {
+    background-color:gray;
+    margin: 0;
+}
+.header {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    display: fixed;
+    padding-left: 70px;
+    padding-right: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.item {
+   display: flex;
+   flex-direction: row;
+   gap: 90px;
+}
+.item a{
+    text-decoration: none;
+    color: white;
+}
+.item a:hover {
+    color: gray;
+    transition: all 0.2s ease-in-out;
+} */
+
+
+/* ===========no 2============= */
+/* .card {
+    box-shadow: 1px ; 
+    padding: 10px;
+    background-color: white;
+    border: 2px solid;
+    border-color: gray;
+    border-radius: 10px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    width: 550px;
+    align-items: center;
+    margin-left: 350px;
+    margin-top: 150px;
+} 
+.harga {
+    color: blue;
+font-weight: bold;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    width: 150px;
+    border-radius: 5px;
+    padding: 10px;
+    transition: all 0.2s;
+} 
+button:hover {
+    background-color: navy; */
+/* } */
+
+ /* =============NO 3=========== */
+
+ /* body {
+    background-color: rgb(255, 255, 255);
+ }
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: navy;
+} */
+
+/* ==========no 4 =========== */
+
+/* .search-box{
+    display: flex;
+    border-radius: 10px;
+}
+.search-box input {
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 25px;
+    border: solid 2px gray;
+    border-radius: 5px;
+} 
+
+button {
+    border-radius: 5px;
+    background-color: blue;
+    color: white;
+    height: 30px;
+    width: 100px;
+} */
+
+
+/* ================no 5============== */
+/* .for {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(120, 120, 120);
+    padding: 20px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+    border: 1px;
+    
+}
+.login {
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+
+button {
+    background-color: blue;
+    color: white;
+
+} */
+
+
+/* =====================no 6====================== */
+
+/* .layout {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    padding: 10px;
+    gap: 30px;
+}
+
+.card {
+    display: flex;
+    border-radius: 20px;
+    flex-direction: column;
+    border: 2px solid #ccc;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+}
+
+.card img {
+    width: 150px;
+    background-color: #fdfdfd;
+    padding: 20px;
+    border-radius: 25px;
+    
+}
+.card p {
+    color: blue;
+}  */
+
+
+
+
+/* ==================no 7========================= */
+/* body {
+    background-color:gray;
+    margin: 0;
+}
+.header {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    display: fixed;
+    padding-left: 70px;
+    padding-right: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.item {
+   display: flex;
+   flex-direction: row;
+   gap: 90px;
+   align-items: center;
+}
+.item a{
+    text-decoration: none;
+    color: white;
+}
+.item a:hover {
+    color: gray;
+    transition: all 0.2s ease-in-out;
+}
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    width: 80px;
+    height: 30px;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: navy;
+    transition: all 0.2s ease-in-out;
+    
+} */
+
+/* ========================no 8 ===================== */
+/* .hero-text {
+    text-align: center ;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+    background-color: rgb(173, 217, 227);
+    margin: 10px ;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+    transition-duration: 0.2s;
+}
+button:hover {
+    background-color: navy;
+    transition: all 0.2s ease-in-out;
+} */
+
+/* ===============no 9================= */
+
+/* .card {
+    border-radius: 10px;
+    display: flex;
+    padding: 5px;
+    border: 1px solid rgb(189, 189, 189);
+    align-items: center;
+    gap: 10px;
+    width: 500px;
+    justify-content: center;
+}
+.card img {
+    width: 200px;
+    border-radius: 20px;
+}
+.card button {
+    margin-left: auto;
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: #2f29a2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+
+}
+
+button:hover{
+    background-color: navy;
+    transition: all 0.3s ease-in-out;
+}
+@media screen and (max-width: 600px) {
+    .card {
+        flex-direction: column;
+        width: 100%;
+    }
+} */
+
+
+/* ===============no 10================ */
+
+/* .box {
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 40px;
+    background-color: white;
+}
+.badge {
+    width: 60px;
+    align-items: center;
+    text-align: center;
+    height: 25px;
+    top: 28px;
+    left: 250px;
+    position: absolute;
+    background-color: red;
+    font-size: 20px;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.box h4 {
+    color: blue;
+} */
+
+
+
+/* ===============no 11================ */
+/* .contact {
+  background-size: cover;
+  height: 100vh;
+  padding: 300px 10%;
+  text-align: center;
+  background: #000000;
+  border: rgb(0, 0, 0) 1px solid;
+  
+}
+
+
+
+.contact h2 {
+  background-color: clear;
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 4px;
+  margin-bottom: 25px;
+}
+
+.contact-box {
+  text-align: center;
+  border: none;
+  width: 500px;
+  margin: 0 auto;
+  padding: 25px;
+  background: cle;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: white;
+}
+
+.contact-box input,
+.contact-box textarea {
+  background-color: white; warna box input
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  resize: none;
+   
+  
+}
+
+.message-box {
+  margin-bottom: 15px;
+  max-width: 20px;
+}
+
+.contact-box button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 8px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  background-color: #170C79;
+  
+} */
+
+
+/* =============no 12 ============ */
+
+/* .navbar {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: relative;
+  text-decoration: none;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.nav-menu a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-menu :hover {
+    color: gray;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Menu */
+/* .nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  text-decoration: none;
+} */
+/* Toggle button (mobile) */
+/* .menu-toggle {
+  display: none;
+  font-size: 20px;
+  cursor: pointer;
+} */
+
+/* Mobile */
+/* @media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  } */
+
+  /* .nav-menu {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: white;
+    color: black;
+    flex-direction: column;
+    display: none;
+  }
+   .nav-menu li {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .nav-menu li a {
+    color: black;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  } */
+
+  
